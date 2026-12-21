@@ -1,16 +1,16 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,50:7b2ff7,100:ff6b6b&height=220&section=header&text=%20OTHMAN%20%7C%20NOX%20COREDEV%20OFFICIAL&fontSize=50&fontAlignY=38&animation=fadeIn&fontColor=white&desc=Developer%20%7C%20Bot%20Creator%20%7C%20Open%20Source&descAlignY=60&descSize=18"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,50:7b2ff7,100:ff6b6b&height=220&section=header&text=OTHMAN%20%7C%20NOX%20COREDEV&fontSize=50&fontAlignY=38&animation=fadeIn&fontColor=white&desc=D%C3%A9veloppeur%20%7C%20Bot%20Creator%20%7C%20Open%20Source&descAlignY=60&descSize=18" alt="Banni\u00e8re"/>
 </p>
 
 <h1 align="center">
-  <img src="https://files.catbox.moe/8rk90e.png" width="64" height="64" alt="NOX PRIMEEE">
+  <img src="https://files.catbox.moe/8rk90e.png" width="64" height="64" alt="NoxCoreDev">
   <br>
-  NoxCoreDev 
+  NoxCoreDev
 </h1>
 
 <p align="center">
   <strong>Othman · NoxCoreDev</strong><br>
-  Bots · Sites web · Tutoriels
+  Bots · Sites web · Tutoriels · Automatisation
 </p>
 
 <p align="center">
@@ -23,27 +23,18 @@
   <a href="https://whatsapp.com/channel/0029VbDIn9u47Xe6gf8JxP3c">
     <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
   </a>
-  <a href="https://www.instagram.com/@NoxCoreDev==">
+  <a href="https://www.instagram.com/noxcoredev">
     <img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=instagram&logoColor=white"/>
   </a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Real%20Name-OTHMAN-ff69b4?style=for-the-badge&logo=vercel&logoColor=white" alt="Real Name"/>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React">
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js">
+  <img src="https://komarev.com/ghpvc/?username=NoxCoreDev&label=Visiteurs+du+profil&color=7b2ff7&style=for-the-badge" alt="Visiteurs du profil"/>
 </p>
 
 ---
 
-## ABOUT ME
+## À propos de moi
 
 ```javascript
 const nox = {
@@ -57,8 +48,37 @@ const nox = {
   motto: "Code with passion, build with purpose."
 }
 ```
-## MY STATISTICS ON GITHUB 
-<div align="center">
 
-<img src="profile/stats.svg" width="49%" alt="GitHub Stats" />
-<img src="https://streak-stats.demolab.com/?user=NoxCoreDev&theme=tokyonight&hide_border=true" width="49%" alt="GitHub Streak" />
+## Stack technique
+
+<p align="center">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React">
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js">
+  <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express">
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP">
+</p>
+
+## Statistiques GitHub
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=NoxCoreDev&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="49%" alt="Stats GitHub"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NoxCoreDev&layout=compact&theme=tokyonight&hide_border=true" width="49%" alt="Langages les plus utilisés"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=NoxCoreDev&theme=tokyonight&hide_border=true" width="98%" alt="Streak GitHub"/>
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=NoxCoreDev&theme=onedark&no-frame=true&no-bg=true&margin-w=6" alt="Trophées GitHub"/>
+</p>
+
+---
+
+<p align="center">
+  <em>Code with passion, build with purpose.</em>
+</p>
