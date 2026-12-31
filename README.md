@@ -23,7 +23,7 @@
   <a href="https://whatsapp.com/channel/0029VbDIn9u47Xe6gf8JxP3c">
     <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
   </a>
-  <a href="https://www.instagram.com/noxcoredev">
+  <a href="https://www.instagram.com/noxprimeeeinc">
     <img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=instagram&logoColor=white"/>
   </a>
 </p>
@@ -41,7 +41,6 @@
 <img src="https://img.shields.io/badge/Indonesia-Medan-38BDF8?style=flat-square&labelColor=0B1120" alt="Indonesia — Medan" />
 
 </div>
----
 
 ## À propos de moi
 
@@ -57,8 +56,6 @@ const nox = {
   motto: "Code with passion, build with purpose."
 }
 ```
-
-## Stack technique
 ## Tech Stack
 
 <div align="center">
@@ -88,16 +85,6 @@ const nox = {
 </picture>
 
 </div>
-<p align="center">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React">
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js">
-  <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express">
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP">
-</p>
 
 ## Statistiques GitHub
 
