@@ -50,7 +50,35 @@ const nox = {
 ```
 
 ## Stack technique
+## Tech Stack
 
+<div align="center">
+
+**Languages & Runtime**
+
+<img src="https://skillicons.dev/icons?i=js,ts,py,nodejs&theme=dark" alt="JavaScript, TypeScript, Python, Node.js" />
+
+**Markup & Styling**
+
+<img src="https://skillicons.dev/icons?i=html,css&theme=dark" alt="HTML, CSS" />
+
+**Tools & Platforms**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,npm&theme=dark" alt="Git, GitHub, VS Code, npm" />
+
+**AI Tools**
+
+<img src="https://cdn.simpleicons.org/claude/D97757" width="48" height="48" alt="Claude" />
+&nbsp;
+<img src="https://ai.sitebard.com/icons/svg/antigravity-color.svg" width="48" height="48" alt="AntiGravity" />
+&nbsp;
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/opencode/FFFFFF" />
+  <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/opencode/111827" />
+  <img src="https://cdn.simpleicons.org/opencode/111827" width="48" height="48" alt="OpenCode" />
+</picture>
+
+</div>
 <p align="center">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
