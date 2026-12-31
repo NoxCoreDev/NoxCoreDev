@@ -38,21 +38,21 @@
 &nbsp;
 <img src="https://komarev.com/ghpvc/?username=xvnsync&style=flat-square&color=38BDF8&labelColor=0B1120&label=Profile+Views" alt="Profile Views" />
 &nbsp;
-<img src="https://img.shields.io/badge/Indonesia-Medan-38BDF8?style=flat-square&labelColor=0B1120" alt="Indonesia — Medan" />
+<img src="https://img.shields.io/badge/Made-In-Guinea-38BDF8?style=flat-square&labelColor=0B1120" alt="Made In — Guinea" />
 
 </div>
 
-## À propos de moi
+## About
 
 ```javascript
 const nox = {
   realName: "Othman",
   pseudo: "NoxCoreDev",
-  role: "Développeur",
-  languages: ["JavaScript", "TypeScript", "Python", "PHP"],
+  role: "Developer",
+  languages: ["Node.js", "Rust", "HTML", "CSS", "JavaScript", "TypeScript", "Python", "PHP"],
   frameworks: ["React", "Next.js", "Node.js", "Express"],
   interests: ["Bots", "Sites web", "APK", "Automatisation"],
-  location: "Guinée",
+  location: "Guinea",
   motto: "Code with passion, build with purpose."
 }
 ```
@@ -104,5 +104,5 @@ const nox = {
 ---
 
 <p align="center">
-  <em>Code with passion, build with purpose.</em>
+  <em>Powered By Noxcoredev</em>
 </p>
