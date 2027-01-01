@@ -3,7 +3,7 @@
 </p>
 
 <div align="center">
-<img src="https://i.postimg.cc/MZg5C9vW/IMG-20261122-015436-345.jpg" width="64" height="40" alt="NoxCoreDev">
+<img src="https://i.postimg.cc/MZg5C9vW/IMG-20261122-015436-345.jpg" width="64" height="80" alt="NoxCoreDev">
 
 ## NoxCoreDev
 
