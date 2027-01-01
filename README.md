@@ -35,7 +35,7 @@
 <img src="https://cdn.simpleicons.org/php/777BB4" width="40" height="40" alt="PHP" title="PHP" />
 <img src="https://cdn.simpleicons.org/go/00ADD8" width="40" height="40" alt="Go" title="Go" />
 <img src="https://cdn.simpleicons.org/openjdk/ED8B00" width="40" height="40" alt="Java" title="Java" />
-<img src="https://cdn.simpleicons.org/csharp/512BD4" width="40" height="40" alt="C#" title="C#" />
+<img src="https://skillicons.dev/icons?i=cs" width="40" height="40" alt="C#" title="C#" />
 <img src="https://cdn.simpleicons.org/cplusplus/00599C" width="40" height="40" alt="C++" title="C++" />
 <img src="https://cdn.simpleicons.org/ruby/CC342D" width="40" height="40" alt="Ruby" title="Ruby" />
 <img src="https://cdn.simpleicons.org/dart/0175C2" width="40" height="40" alt="Dart" title="Dart" />
@@ -95,8 +95,6 @@
 <img src="https://cdn.simpleicons.org/telegram/26A5E4" width="40" height="40" alt="Telegram" title="Telegram" />
 <img src="https://cdn.simpleicons.org/discord/5865F2" width="40" height="40" alt="Discord" title="Discord" />
 <img src="https://cdn.simpleicons.org/whatsapp/25D366" width="40" height="40" alt="WhatsApp" title="WhatsApp" />
-<img src="https://cdn.simpleicons.org/twilio/F22F46" width="40" height="40" alt="Twilio" title="Twilio" />
-<img src="https://cdn.simpleicons.org/sendgrid/1A82E2" width="40" height="40" alt="SendGrid" title="SendGrid" />
 <img src="https://cdn.simpleicons.org/stripe/635BFF" width="40" height="40" alt="Stripe" title="Stripe" />
 
 **Automation & testing**
@@ -104,7 +102,6 @@
 <img src="https://cdn.simpleicons.org/n8n/EA4B71" width="40" height="40" alt="n8n" title="n8n" />
 <img src="https://cdn.simpleicons.org/zapier/FF4A00" width="40" height="40" alt="Zapier" title="Zapier" />
 <img src="https://cdn.simpleicons.org/puppeteer/40B5A4" width="40" height="40" alt="Puppeteer" title="Puppeteer" />
-<img src="https://cdn.simpleicons.org/playwright/2EAD33" width="40" height="40" alt="Playwright" title="Playwright" />
 <img src="https://cdn.simpleicons.org/selenium/43B02A" width="40" height="40" alt="Selenium" title="Selenium" />
 <img src="https://cdn.simpleicons.org/jest/C21325" width="40" height="40" alt="Jest" title="Jest" />
 <img src="https://cdn.simpleicons.org/cypress/FFFFFF" width="40" height="40" alt="Cypress" title="Cypress" />
@@ -122,11 +119,10 @@
 <img src="https://cdn.simpleicons.org/linux/FCC624" width="40" height="40" alt="Linux" title="Linux" />
 <img src="https://cdn.simpleicons.org/ubuntu/E95420" width="40" height="40" alt="Ubuntu" title="Ubuntu" />
 <img src="https://cdn.simpleicons.org/debian/A81D33" width="40" height="40" alt="Debian" title="Debian" />
-<img src="https://cdn.simpleicons.org/amazonaws/FF9900" width="40" height="40" alt="AWS" title="AWS" />
+<img src="https://skillicons.dev/icons?i=aws" width="40" height="40" alt="AWS" title="AWS" />
 <img src="https://cdn.simpleicons.org/googlecloud/4285F4" width="40" height="40" alt="Google Cloud" title="Google Cloud" />
 <img src="https://cdn.simpleicons.org/cloudflare/F38020" width="40" height="40" alt="Cloudflare" title="Cloudflare" />
 <img src="https://cdn.simpleicons.org/digitalocean/0080FF" width="40" height="40" alt="DigitalOcean" title="DigitalOcean" />
-<img src="https://cdn.simpleicons.org/heroku/430098" width="40" height="40" alt="Heroku" title="Heroku" />
 <img src="https://cdn.simpleicons.org/netlify/00C7B7" width="40" height="40" alt="Netlify" title="Netlify" />
 <img src="https://cdn.simpleicons.org/vercel/FFFFFF" width="40" height="40" alt="Vercel" title="Vercel" />
 <img src="https://cdn.simpleicons.org/render/FFFFFF" width="40" height="40" alt="Render" title="Render" />
@@ -139,7 +135,7 @@
 <img src="https://cdn.simpleicons.org/github/FFFFFF" width="40" height="40" alt="GitHub" title="GitHub" />
 <img src="https://cdn.simpleicons.org/gitlab/FC6D26" width="40" height="40" alt="GitLab" title="GitLab" />
 <img src="https://cdn.simpleicons.org/bitbucket/2684FF" width="40" height="40" alt="Bitbucket" title="Bitbucket" />
-<img src="https://cdn.simpleicons.org/visualstudiocode/007ACC" width="40" height="40" alt="VS Code" title="VS Code" />
+<img src="https://skillicons.dev/icons?i=vscode" width="40" height="40" alt="VS Code" title="VS Code" />
 <img src="https://cdn.simpleicons.org/npm/CB3837" width="40" height="40" alt="npm" title="npm" />
 <img src="https://cdn.simpleicons.org/yarn/2C8EBB" width="40" height="40" alt="Yarn" title="Yarn" />
 <img src="https://cdn.simpleicons.org/pnpm/F69220" width="40" height="40" alt="pnpm" title="pnpm" />
@@ -154,7 +150,6 @@
 **AI tools**
 
 <img src="https://cdn.simpleicons.org/claude/D97757" width="40" height="40" alt="Claude" title="Claude" />
-<img src="https://cdn.simpleicons.org/openai/FFFFFF" width="40" height="40" alt="OpenAI" title="OpenAI" />
 <img src="https://cdn.simpleicons.org/huggingface/FFD21E" width="40" height="40" alt="Hugging Face" title="Hugging Face" />
 <img src="https://cdn.simpleicons.org/ollama/FFFFFF" width="40" height="40" alt="Ollama" title="Ollama" />
 <img src="https://ai.sitebard.com/icons/svg/antigravity-color.svg" width="40" height="40" alt="AntiGravity" title="AntiGravity" />
