@@ -31,19 +31,19 @@
 
 **Languages & runtime**
 
-<img src="https://skillicons.dev/icons?i=js,ts,py,nodejs,rust,php&theme=dark" alt="JavaScript, TypeScript, Python, Node.js, Rust, PHP" />
+<img src="https://skillicons.dev/icons?i=js,ts,py,nodejs,rust,php&theme=dark" alt="JavaScript, TypeScript, Python, Node.js, Rust, PHP, Luna" />
 
 **Web: frameworks & markup**
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,express,html,css&theme=dark" alt="React, Next.js, Express, HTML, CSS" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,express,html,css&theme=dark" alt="React, Vite, Next.js, Express, HTML, CSS" />
 
 **Tools & platforms**
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,npm&theme=dark" alt="Git, GitHub, VS Code, npm" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,npm&theme=dark" alt="Git, GitHub, VS Code, npm, vercel, Render" />
 
 **AI tools**
 
-<img src="https://cdn.simpleicons.org/claude/D97757" width="48" height="48" alt="Claude" />
+<img src="https://cdn.simpleicons.org/claude/D97757" width="48" height="48" alt="Claude, Manus, Geremi" />
 &nbsp;
 <img src="https://ai.sitebard.com/icons/svg/antigravity-color.svg" width="48" height="48" alt="AntiGravity" />
 &nbsp;
