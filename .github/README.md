@@ -7,7 +7,7 @@
 
 # NoxCoreDev
 
-**Hi, I’m Othman, also known as Nox Primeee CEO & Founder of Xiven Co.,Ltd Company I'm A passionate self-taught developer specializing in automotion and DevOps*<br>
+*Hi, I’m Othman, also known as Nox Primeee CEO & Founder of Xiven Co.,Ltd Company I'm A passionate self-taught developer specializing in automotion and DevOps*<br>
 
 <a href="https://github.com/NoxCoreDev">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=640&lines=Building+APIs%2C+bots%2C+and+tools;Web+scraping+with+JavaScript+%26+Node.js;Clean+code%2C+tested+before+sharing" alt="Animated text" />
