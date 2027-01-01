@@ -35,11 +35,15 @@
 
 **Databases & backend services**
 
-<img src="https://skillicons.dev/icons?i=mongodb,firebase&theme=dark" alt="MongoDB, Firebase" />
+<img src="https://skillicons.dev/icons?i=mongodb,firebase,postgres,redis&theme=dark" alt="MongoDB, Firebase, PostgreSQL, Redis" />
+
+**DevOps & servers**
+
+<img src="https://skillicons.dev/icons?i=linux,nginx,docker,githubactions&theme=dark" alt="Linux, Nginx, Docker, GitHub Actions" />
 
 **Tools & platforms**
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,npm,docker,figma,postman,vercel&theme=dark" alt="Git, GitHub, VS Code, npm, Docker, Figma, Postman, Vercel" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,npm,figma,postman,vercel&theme=dark" alt="Git, GitHub, VS Code, npm, Figma, Postman, Vercel" />
 
 **Other tools**
 
@@ -65,6 +69,10 @@
 <br/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7b2ff7,100:00c6ff&height=110&section=header&text=GitHub%20Stats&fontSize=30&fontColor=ffffff&fontAlignY=60" width="100%" alt="GitHub Stats"/>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/NoxCoreDev/noxcoredev/main/.github/profile/stats-live.svg" alt="NoxCoreDev live GitHub stats"/>
+</p>
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=NoxCoreDev&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="49%" alt="GitHub stats"/>
