@@ -114,6 +114,6 @@ Need a bot, a website or an automation? Reach out on WhatsApp or open an issue o
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,50:7b2ff7,100:ff6b6b&height=120&section=footer" width="100%" alt="Footer"/>
 
 <p align="center">
-  <em>Copyright © Othman - NoxCoreDev 2024 – 2026</em><br/>
+  <em>Othman NoxCoreDev - Copyright © 2024 2027</em><br/>
   <img src="https://komarev.com/ghpvc/?username=NoxCoreDev&style=flat-square&color=38BDF8&labelColor=0B1120&label=Profile+Views" alt="Profile views" />
 </p>
