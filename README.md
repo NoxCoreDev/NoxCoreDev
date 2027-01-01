@@ -27,15 +27,22 @@
 
 **Languages & runtime**
 
-<img src="https://skillicons.dev/icons?i=js,ts,py,nodejs,rust,php&theme=dark" alt="JavaScript, TypeScript, Python, Node.js, Rust, PHP, Luna" />
+<img src="https://skillicons.dev/icons?i=js,ts,py,nodejs,rust,php&theme=dark" alt="JavaScript, TypeScript, Python, Node.js, Rust, PHP" />
 
 **Web: frameworks & markup**
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,express,html,css&theme=dark" alt="React, Vite, Next.js, Express, HTML, CSS" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,vite,express,html,css&theme=dark" alt="React, Next.js, Vite, Express, HTML, CSS" />
 
 **Tools & platforms**
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,npm&theme=dark" alt="Git, GitHub, VS Code, npm, vercel, Render" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,npm,vercel&theme=dark" alt="Git, GitHub, VS Code, npm, Vercel" />
+
+**Other tools**
+
+<img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" alt="Render" />
+<img src="https://img.shields.io/badge/Luna-1F2937?style=for-the-badge" alt="Luna" />
+<img src="https://img.shields.io/badge/Manus-111827?style=for-the-badge" alt="Manus" />
+<img src="https://img.shields.io/badge/Geremi-111827?style=for-the-badge" alt="Geremi" />
 
 **AI tools**
 
