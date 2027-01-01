@@ -27,41 +27,56 @@
 
 **Languages & runtime**
 
-<img src="https://skillicons.dev/icons?i=js,ts,py,nodejs,rust,php&theme=dark" alt="JavaScript, TypeScript, Python, Node.js, Rust, PHP" />
+<img src="https://cdn.simpleicons.org/javascript/F7DF1E" width="40" height="40" alt="JavaScript" title="JavaScript" />
+<img src="https://cdn.simpleicons.org/typescript/3178C6" width="40" height="40" alt="TypeScript" title="TypeScript" />
+<img src="https://cdn.simpleicons.org/python/3776AB" width="40" height="40" alt="Python" title="Python" />
+<img src="https://cdn.simpleicons.org/nodedotjs/339933" width="40" height="40" alt="Node.js" title="Node.js" />
+<img src="https://cdn.simpleicons.org/rust/FFFFFF" width="40" height="40" alt="Rust" title="Rust" />
+<img src="https://cdn.simpleicons.org/php/777BB4" width="40" height="40" alt="PHP" title="PHP" />
 
 **Web: frameworks & markup**
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,vite,express,tailwind,html,css&theme=dark" alt="React, Next.js, Vite, Express, Tailwind CSS, HTML, CSS" />
+<img src="https://cdn.simpleicons.org/react/61DAFB" width="40" height="40" alt="React" title="React" />
+<img src="https://cdn.simpleicons.org/nextdotjs/FFFFFF" width="40" height="40" alt="Next.js" title="Next.js" />
+<img src="https://cdn.simpleicons.org/vite/646CFF" width="40" height="40" alt="Vite" title="Vite" />
+<img src="https://cdn.simpleicons.org/express/FFFFFF" width="40" height="40" alt="Express" title="Express" />
+<img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" width="40" height="40" alt="Tailwind CSS" title="Tailwind CSS" />
+<img src="https://cdn.simpleicons.org/html5/E34F26" width="40" height="40" alt="HTML5" title="HTML5" />
+<img src="https://cdn.simpleicons.org/css/1572B6" width="40" height="40" alt="CSS3" title="CSS3" />
 
 **Databases & backend services**
 
-<img src="https://skillicons.dev/icons?i=mongodb,firebase,postgres,redis&theme=dark" alt="MongoDB, Firebase, PostgreSQL, Redis" />
+<img src="https://cdn.simpleicons.org/mongodb/47A248" width="40" height="40" alt="MongoDB" title="MongoDB" />
+<img src="https://cdn.simpleicons.org/firebase/FFCA28" width="40" height="40" alt="Firebase" title="Firebase" />
+<img src="https://cdn.simpleicons.org/postgresql/4169E1" width="40" height="40" alt="PostgreSQL" title="PostgreSQL" />
+<img src="https://cdn.simpleicons.org/redis/DC382D" width="40" height="40" alt="Redis" title="Redis" />
 
 **DevOps & servers**
 
-<img src="https://skillicons.dev/icons?i=linux,nginx,docker,githubactions&theme=dark" alt="Linux, Nginx, Docker, GitHub Actions" />
+<img src="https://cdn.simpleicons.org/linux/FCC624" width="40" height="40" alt="Linux" title="Linux" />
+<img src="https://cdn.simpleicons.org/nginx/009639" width="40" height="40" alt="Nginx" title="Nginx" />
+<img src="https://cdn.simpleicons.org/docker/2496ED" width="40" height="40" alt="Docker" title="Docker" />
+<img src="https://cdn.simpleicons.org/githubactions/2088FF" width="40" height="40" alt="GitHub Actions" title="GitHub Actions" />
+<img src="https://cdn.simpleicons.org/render/FFFFFF" width="40" height="40" alt="Render" title="Render" />
+<img src="https://cdn.simpleicons.org/vercel/FFFFFF" width="40" height="40" alt="Vercel" title="Vercel" />
 
 **Tools & platforms**
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,npm,figma,postman,vercel&theme=dark" alt="Git, GitHub, VS Code, npm, Figma, Postman, Vercel" />
-
-**Other tools**
-
-<img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" alt="Render" />
-<img src="https://img.shields.io/badge/Luna-1F2937?style=for-the-badge" alt="Luna" />
-<img src="https://img.shields.io/badge/Manus-111827?style=for-the-badge" alt="Manus" />
-<img src="https://img.shields.io/badge/Geremi-111827?style=for-the-badge" alt="Geremi" />
+<img src="https://cdn.simpleicons.org/git/F05032" width="40" height="40" alt="Git" title="Git" />
+<img src="https://cdn.simpleicons.org/github/FFFFFF" width="40" height="40" alt="GitHub" title="GitHub" />
+<img src="https://cdn.simpleicons.org/visualstudiocode/007ACC" width="40" height="40" alt="VS Code" title="VS Code" />
+<img src="https://cdn.simpleicons.org/npm/CB3837" width="40" height="40" alt="npm" title="npm" />
+<img src="https://cdn.simpleicons.org/figma/F24E1E" width="40" height="40" alt="Figma" title="Figma" />
+<img src="https://cdn.simpleicons.org/postman/FF6C37" width="40" height="40" alt="Postman" title="Postman" />
 
 **AI tools**
 
-<img src="https://cdn.simpleicons.org/claude/D97757" width="48" height="48" alt="Claude, Manus, Geremi" />
-&nbsp;
-<img src="https://ai.sitebard.com/icons/svg/antigravity-color.svg" width="48" height="48" alt="AntiGravity" />
-&nbsp;
+<img src="https://cdn.simpleicons.org/claude/D97757" width="40" height="40" alt="Claude" title="Claude" />
+<img src="https://ai.sitebard.com/icons/svg/antigravity-color.svg" width="40" height="40" alt="AntiGravity" title="AntiGravity" />
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/opencode/FFFFFF" />
   <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/opencode/111827" />
-  <img src="https://cdn.simpleicons.org/opencode/111827" width="48" height="48" alt="OpenCode" />
+  <img src="https://cdn.simpleicons.org/opencode/111827" width="40" height="40" alt="OpenCode" title="OpenCode" />
 </picture>
 
 </div>
@@ -75,16 +90,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=NoxCoreDev&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="49%" alt="GitHub stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NoxCoreDev&layout=compact&theme=tokyonight&hide_border=true" width="49%" alt="Top languages"/>
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com/?user=NoxCoreDev&theme=tokyonight&hide_border=true" width="98%" alt="GitHub streak"/>
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=NoxCoreDev&theme=onedark&no-frame=true&no-bg=true&margin-w=6" alt="GitHub trophies"/>
 </p>
 
 <!-- Animated snake: enable once the GitHub Action is set up
