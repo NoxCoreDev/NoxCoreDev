@@ -25,19 +25,6 @@
 
 <br/>
 
-```javascript
-const nox = {
-  realName: "Othman",
-  pseudo: "NoxCoreDev",
-  role: "Developer",
-  languages: ["Node.js", "Rust", "HTML", "CSS", "JavaScript", "TypeScript", "Python", "PHP"],
-  frameworks: ["React", "Next.js", "Node.js", "Express"],
-  interests: ["Bots", "Websites", "APK", "Automation"],
-  location: "Guinea",
-  motto: "Code with passion, build with purpose."
-}
-```
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,100:ff6b6b&height=110&section=header&text=Tech%20Stack&fontSize=30&fontColor=ffffff&fontAlignY=60" width="100%" alt="Tech Stack"/>
 
 <div align="center">
