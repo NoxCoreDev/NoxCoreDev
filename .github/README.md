@@ -9,10 +9,8 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7b2ff7,100:00c6ff&height=110&section=header&text=About&fontSize=30&fontColor=ffffff&fontAlignY=60" width="100%" alt="About"/>
 
 <a href="https://github.com/NoxCoreDev">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=640&lines=Building+APIs%2C+bots%2C+and+tools;Web+scraping+with+JavaScript+%26+Node.js;Clean+code%2C+tested+before+sharing" alt="Animated text" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=640&lines=Hi%2C+I%27m+Othman%2C+also+known+as+Nox+Primeee;CEO+%26+Founder+of+Xiven+Co.%2CLtd+Company;I%27m+a+passionate+self-taught+developer;specializing+in+automotion+and+DevOps" alt="Animated text" />
 </a>
-
-*Hi, I’m Othman, also known as Nox Primeee CEO & Founder of Xiven Co.,Ltd Company I'm A passionate self-taught developer specializing in automotion and DevOps*<br>
 
 <br/>
 
@@ -100,6 +98,6 @@ Need a bot, a website or an automation? Reach out on WhatsApp or open an issue o
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,50:7b2ff7,100:ff6b6b&height=120&section=footer" width="100%" alt="Footer"/>
 
 <p align="center">
-  <em>Copyright © Othman - NoxCoreDev 2024 – 2026</em><br/>
+  <em>Othman NoxCoreDev - Copyright © 2024 2027</em><br/>
   <img src="https://komarev.com/ghpvc/?username=NoxCoreDev&style=flat-square&color=38BDF8&labelColor=0B1120&label=Profile+Views" alt="Profile views" />
 </p>
