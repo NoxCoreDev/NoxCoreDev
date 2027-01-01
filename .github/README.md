@@ -3,9 +3,9 @@
 </p>
 
 <div align="center">
-<img src="https://i.postimg.cc/MZg5C9vW/IMG-20261122-015436-345.jpg" width="64" height="100" alt="NoxCoreDev">
+<img src="https://i.postimg.cc/MZg5C9vW/IMG-20261122-015436-345.jpg" width="64" height="1000" alt="NoxCoreDev">
 
-# NoxCoreDev
+## NoxCoreDev
 
 *Hi, I’m Othman, also known as Nox Primeee CEO & Founder of Xiven Co.,Ltd Company I'm A passionate self-taught developer specializing in automotion and DevOps*<br>
 
