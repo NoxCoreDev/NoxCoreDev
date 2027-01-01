@@ -12,15 +12,6 @@
 
 <br/>
 
-<a href="https://github.com/NoxCoreDev"><img src="https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="https://www.youtube.com/@NNoxCoreDev"><img src="https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=youtube&logoColor=white"/></a>
-<a href="https://whatsapp.com/channel/0029VbDIn9u47Xe6gf8JxP3c"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/></a>
-<a href="https://www.instagram.com/noxprimeeeinc"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=instagram&logoColor=white"/></a>
-
-</div>
-
-<br/>
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,100:ff6b6b&height=110&section=header&text=Tech%20Stack&fontSize=30&fontColor=ffffff&fontAlignY=60" width="100%" alt="Tech Stack"/>
 
 <div align="center">
@@ -104,7 +95,14 @@
 -->
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,100:7b2ff7&height=110&section=header&text=Contact&fontSize=30&fontColor=ffffff&fontAlignY=60" width="100%" alt="Contact"/>
+<a href="https://github.com/NoxCoreDev"><img src="https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://www.youtube.com/@NNoxCoreDev"><img src="https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=youtube&logoColor=white"/></a>
+<a href="https://whatsapp.com/channel/0029VbDIn9u47Xe6gf8JxP3c"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/></a>
+<a href="https://www.instagram.com/noxprimeeeinc"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=instagram&logoColor=white"/></a>
 
+</div>
+
+<br/>
 <div align="center">
 
 Need a bot, a website or an automation? Reach out on WhatsApp or open an issue on GitHub.
