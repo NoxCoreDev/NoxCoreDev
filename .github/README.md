@@ -6,6 +6,7 @@
 <img src="https://i.postimg.cc/MZg5C9vW/IMG-20261122-015436-345.jpg" width="64" height="80" alt="NoxCoreDev">
 
 ## NoxCoreDev
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7b2ff7,100:00c6ff&height=110&section=header&text=About&fontSize=30&fontColor=ffffff&fontAlignY=60" width="100%" alt="About"/>
 
 *Hi, I’m Othman, also known as Nox Primeee CEO & Founder of Xiven Co.,Ltd Company I'm A passionate self-taught developer specializing in automotion and DevOps*<br>
 
@@ -23,8 +24,6 @@
 </div>
 
 <br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7b2ff7,100:00c6ff&height=110&section=header&text=About&fontSize=30&fontColor=ffffff&fontAlignY=60" width="100%" alt="About"/>
 
 ```javascript
 const nox = {
