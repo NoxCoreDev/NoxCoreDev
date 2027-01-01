@@ -41,6 +41,16 @@ const nox = {
 }
 ```
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff6b6b,100:7b2ff7&height=110&section=header&text=Ce%20que%20je%20fais&fontSize=30&fontColor=ffffff&fontAlignY=60" width="100%" alt="Ce que je fais"/>
+
+| | Domaine | Ce que ça couvre |
+|---|---|---|
+| 🤖 | **Bots** | Bots Discord et Telegram, commandes, modération, automatisations de serveur |
+| 🌐 | **Sites web** | Interfaces front-end et APIs Node.js / Express, du design au déploiement |
+| 📱 | **APK** | Applications Android et outils packagés |
+| ⚙️ | **Automatisation** | Scripts, scraping JavaScript / Node.js, tâches planifiées, workflows GitHub Actions |
+| 🎓 | **Tutoriels** | Partage de connaissances sur le code, les bots et l'automatisation, sur YouTube |
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,100:ff6b6b&height=110&section=header&text=Stack%20technique&fontSize=30&fontColor=ffffff&fontAlignY=60" width="100%" alt="Stack technique"/>
 
 <div align="center">
@@ -49,13 +59,9 @@ const nox = {
 
 <img src="https://skillicons.dev/icons?i=js,ts,py,nodejs,rust,php&theme=dark" alt="JavaScript, TypeScript, Python, Node.js, Rust, PHP" />
 
-**Frameworks**
+**Web : frameworks & markup**
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,express&theme=dark" alt="React, Next.js, Express" />
-
-**Markup & styling**
-
-<img src="https://skillicons.dev/icons?i=html,css&theme=dark" alt="HTML, CSS" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,express,html,css&theme=dark" alt="React, Next.js, Express, HTML, CSS" />
 
 **Outils & plateformes**
 
@@ -76,12 +82,6 @@ const nox = {
 </div>
 
 <br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff6b6b,100:7b2ff7&height=110&section=header&text=Projets&fontSize=30&fontColor=ffffff&fontAlignY=60" width="100%" alt="Projets"/>
-
-| Projet | Description | Statut |
-|--------|-------------|--------|
-| **[NOXGRAM](https://noxgram.noxcoredev.xyz)** | Messagerie type Telegram / WhatsApp, serveur Node.js sur VPS | v3 en ligne · v4 en cours |
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7b2ff7,100:00c6ff&height=110&section=header&text=Statistiques&fontSize=30&fontColor=ffffff&fontAlignY=60" width="100%" alt="Statistiques"/>
 
@@ -108,9 +108,20 @@ const nox = {
 </p>
 -->
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,100:7b2ff7&height=110&section=header&text=Contact&fontSize=30&fontColor=ffffff&fontAlignY=60" width="100%" alt="Contact"/>
+
+<div align="center">
+
+Un bot, un site ou une automatisation à faire ? Écris-moi sur WhatsApp ou ouvre une issue sur GitHub.
+
+<a href="https://whatsapp.com/channel/0029VbDIn9u47Xe6gf8JxP3c"><img src="https://img.shields.io/badge/Rejoindre_WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/></a>
+<a href="https://github.com/NoxCoreDev"><img src="https://img.shields.io/badge/Issues_GitHub-121011?style=for-the-badge&logo=github&logoColor=white"/></a>
+
+</div>
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,50:7b2ff7,100:ff6b6b&height=120&section=footer" width="100%" alt="Pied de page"/>
 
 <p align="center">
-  <em>Powered by NoxCoreDev</em><br/>
+  <em>Copyright © Othman - NoxCoreDev 2024 2027</em><br/>
   <img src="https://komarev.com/ghpvc/?username=NoxCoreDev&style=flat-square&color=38BDF8&labelColor=0B1120&label=Visites+du+profil" alt="Visites du profil" />
 </p>
