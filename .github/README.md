@@ -1,9 +1,8 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,50:7b2ff7,100:ff6b6b&height=220&section=header&text=OTHMAN%20%7C%20NOX%20COREDEV&fontSize=50&fontAlignY=38&animation=fadeIn&fontColor=white&desc=D%C3%A9veloppeur%20%7C%20Bot%20Creator%20%7C%20Open%20Source&descAlignY=60&descSize=18" alt="Banner"/>
 </p>
-
-<div align="center">
 [![IMG-20261121-044244-036.jpg](https://i.postimg.cc/pV3CwspF/IMG-20261121-044244-036.jpg)](https://postimg.cc/K4rtLr7G)
+<div align="center">
 <img src="https://i.postimg.cc/pV3CwspF/IMG-20261121-044244-036.jpg" width="64" height="64" alt="NoxCoreDev">
 
 # NoxCoreDev
