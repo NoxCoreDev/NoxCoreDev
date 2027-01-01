@@ -4,9 +4,8 @@
 
 <div align="center">
 <img src="https://i.postimg.cc/MZg5C9vW/IMG-20261122-015436-345.jpg" width="200" height="250" alt="NoxCoreDev">
-
-## NoxCoreDev
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7b2ff7,100:00c6ff&height=110&section=header&text=About&fontSize=30&fontColor=ffffff&fontAlignY=60" width="100%" alt="About"/>
+## NoxCoreDev
 
 <a href="https://github.com/NoxCoreDev">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=640&lines=Hi%2C+I%27m+Othman%2C+also+known+as+Nox+Primeee;CEO+%26+Founder+of+Xiven+Co.%2CLtd+Company;I%27m+a+passionate+self-taught+developer;specializing+in+automotion+and+DevOps" alt="Animated text" />
