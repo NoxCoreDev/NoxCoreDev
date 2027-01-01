@@ -67,10 +67,6 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7b2ff7,100:00c6ff&height=110&section=header&text=GitHub%20Stats&fontSize=30&fontColor=ffffff&fontAlignY=60" width="100%" alt="GitHub Stats"/>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/NoxCoreDev/noxcoredev/main/.github/profile/stats.svg" alt="NoxCoreDev GitHub stats"/>
-</p>
-
-<p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=NoxCoreDev&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="49%" alt="GitHub stats"/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NoxCoreDev&layout=compact&theme=tokyonight&hide_border=true" width="49%" alt="Top languages"/>
 </p>
