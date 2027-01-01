@@ -31,11 +31,15 @@
 
 **Web: frameworks & markup**
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,vite,express,html,css&theme=dark" alt="React, Next.js, Vite, Express, HTML, CSS" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,vite,express,tailwind,html,css&theme=dark" alt="React, Next.js, Vite, Express, Tailwind CSS, HTML, CSS" />
+
+**Databases & backend services**
+
+<img src="https://skillicons.dev/icons?i=mongodb,firebase&theme=dark" alt="MongoDB, Firebase" />
 
 **Tools & platforms**
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,npm,vercel&theme=dark" alt="Git, GitHub, VS Code, npm, Vercel" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,npm,docker,figma,postman,vercel&theme=dark" alt="Git, GitHub, VS Code, npm, Docker, Figma, Postman, Vercel" />
 
 **Other tools**
 
